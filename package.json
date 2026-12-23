@@ -1,0 +1,12 @@
+{
+  "name": "mdmislam",
+  "private": true,
+  "description": "Academic portfolio of Md. Mominul Islam",
+  "license": "MIT",
+  "scripts": {
+    "build:js": "uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js"
+  },
+  "devDependencies": {
+    "uglify-js": "^3.19.3"
+  }
+}

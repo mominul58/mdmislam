@@ -1,0 +1,23 @@
+---
+layout: archive
+title: "Software and data"
+permalink: /software/
+author_profile: true
+---
+
+{% include base_path %}
+
+<div class="card-grid">
+{% assign items = site.portfolio | sort: "order" %}
+{% for item in items %}
+  <section class="card" id="{{ item.title | slugify }}">
+    <img src="{{ base_path }}/images/software/{{ item.image }}" alt="{{ item.image_alt }}" width="960" height="540">
+    <div class="card__body">
+      <p class="card__kind">{{ item.kind }}</p>
+      <h2 class="card__title">{{ item.title }}</h2>
+      <div class="card__text">{{ item.content }}</div>
+      <p class="card__links">{% for link in item.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>
+    </div>
+  </section>
+{% endfor %}
+</div>

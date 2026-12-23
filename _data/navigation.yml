@@ -1,0 +1,16 @@
+# Links in the header, in order
+main:
+  - title: "Publications"
+    url: /publications/
+  - title: "Research"
+    url: /research/
+  - title: "Conferences"
+    url: /talks/
+  - title: "Software"
+    url: /software/
+  - title: "Updates"
+    url: /updates/
+  - title: "Gallery"
+    url: /gallery/
+  - title: "CV"
+    url: /cv/

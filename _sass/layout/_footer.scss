@@ -1,0 +1,139 @@
+/* ==========================================================================
+   FOOTER: one slim line at the end of the page
+   ========================================================================== */
+
+/* on short pages, keep the footer at the bottom of the window */
+body {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-height: 100vh;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+#main {
+  width: 100%;
+  flex: 1 0 auto;
+}
+
+.page__footer {
+  flex: none;
+  margin-top: 1.5em;
+  background-color: var(--global-footer-bg-color);
+  color: var(--global-text-color-light);
+  border-top: 1px solid var(--global-border-color);
+
+  footer {
+    max-width: $x-large;
+    margin: 0 auto;
+    padding: 0.5em 1em;
+    text-align: center;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+.page__footer-copyright {
+  font-family: $global-font-family;
+  font-size: $type-size-7;
+  line-height: 1.5;
+}
+
+/* journal quartile label */
+.q-badge {
+  padding: 0 0.4em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+  font-size: 0.8em;
+}
+
+.photo-grid {
+  columns: 2 220px;
+  column-gap: 0.8em;
+
+  img {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.8em;
+    border-radius: 4px;
+  }
+}
+
+/* justified text; phones stay left-aligned because narrow lines leave wide gaps */
+@include breakpoint($small) {
+  .page__content p,
+  .page__content li,
+  .archive p,
+  .archive__item {
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  .archive__item-title {
+    text-align: left;
+    hyphens: manual;
+  }
+}
+
+/* cards on the Software page */
+.card-grid {
+  display: grid;
+  gap: 1.5em;
+  margin-top: 1.5em;
+
+  @include breakpoint($small) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--global-border-color);
+  border-radius: 8px;
+  scroll-margin-top: $masthead-height;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  .card__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1em 1.1em 1.1em;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9em;
+    text-align: left;
+    hyphens: manual;
+  }
+
+  .card__kind {
+    color: var(--global-text-color-light);
+    font-size: 0.8em;
+  }
+
+  .card__title {
+    margin: 0.1em 0 0.4em;
+    font-size: 1.15em;
+  }
+
+  .card__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em 1.2em;
+    margin-top: auto;
+    padding-top: 0.9em;
+    font-weight: bold;
+  }
+}

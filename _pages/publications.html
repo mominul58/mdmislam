@@ -1,0 +1,18 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p>10 journal articles and 1 book chapter. See also <a href="{{ base_path }}/talks/">conference work</a>, <a href="{{ base_path }}/research/#manuscripts-under-review">19 manuscripts under review</a> and my <a href="{{ site.author.googlescholar }}">Google Scholar profile</a>. * marks the corresponding author, and Q is the journal quartile where known.</p>
+
+{% assign pubs = site.publications | sort: "order" %}
+{% for category in site.publication_category %}
+  <h2>{{ category[1].title }}</h2><hr />
+  {% for post in pubs %}
+    {% if post.category == category[0] %}{% include archive-single.html %}{% endif %}
+  {% endfor %}
+{% endfor %}
