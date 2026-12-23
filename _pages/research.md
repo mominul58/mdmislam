@@ -15,25 +15,6 @@ author_profile: true
 * Hydroclimatic extremes
 * Earth observation
 
-## Ongoing projects
-
-* Regional Frequency Analysis of Extreme Daily Rainfall in the Surma–Kushiyara Basin, Bangladesh: Quality Control, Model Evaluation, and Return-Level Estimation
-* When Will Extreme Rainfall End? Explainable Prediction of Rainfall Persistence and Termination in the Northeastern Haor Region of Bangladesh
-* Understanding Multi-Hazard Risks in a Changing Climate: A Review of Global Patterns, Drivers, and Impacts (2015–2025)
-
-## Completed projects
-
-Manuscripts prepared for submission.
-
-* An Explainable AI-Enhanced Watershed Digital Twin for Streamflow Prediction under Hydroclimatic Extremes in the Transboundary Sari-Gowain Basin
-* Hydroclimatic whiplash and cropland stress in the Sunamganj Haor, Bangladesh
-* Spatiotemporal Hydro-Environmental Controls on Vegetation Condition in Ratargul Swamp Forest: An Explainable Remote-Sensing and Machine-Learning Assessment
-
-## Theses
-
-* **MS thesis:** [Seasonal Water Paradox and Compound Hydroclimatic Risk Regimes in Bangladesh's Teesta River Basin: A Multi-Source Remote Sensing and Machine Learning Assessment](https://drive.google.com/file/d/1w-O7oJ8jgObUzvtMe8VhtuLcTHvOO_4q/view?usp=sharing)
-* **BSc research project:** [What Shapes Earthquake Risk in Bangladesh? Geospatial Insights from Physical and Social Factors Using a Spatial Meta-Regression Approach](https://drive.google.com/file/d/19F2S4iPMYGQ3waHf5sSjGPxxNi88a2rc/view?usp=sharing)
-
 ## Manuscripts under review
 
 19 manuscripts. \* marks the corresponding author.
@@ -57,3 +38,22 @@ Manuscripts prepared for submission.
 1. Kabir, M. N., Islam, M. A., <b>Islam, Md. M.</b>\*, Hridi, T. T., Sakib, T. A., & Seum, A. B. A. Spatiotemporal Seismic Hazard Assessment of Bangladesh Using Zero-Inflated and Regime-Based Probabilistic Models. *Journal of GeoRisk (Taylor & Francis)*
 1. Kabir, M. N., Islam, M. A., <b>Islam, Md. M.</b>\*, Afrose, T., Any, M. K., & Biswas, S. Non-Stationary Seismic Regimes in Bangladesh Revealed by a Century-Long Earthquake Energy Record (1915–2025). *Journal of Seismology*
 1. <b>Islam, M. M.</b>, Ahmed, Z., & Basak, R. Assessing the Impact of Mining on Agricultural Livelihood Vulnerability and Household Food Insecurity in Bangladesh's Largest Coal Mine Area. *Sustainable Future (Elsevier)*
+
+## Ongoing projects
+
+* Regional Frequency Analysis of Extreme Daily Rainfall in the Surma–Kushiyara Basin, Bangladesh: Quality Control, Model Evaluation, and Return-Level Estimation
+* When Will Extreme Rainfall End? Explainable Prediction of Rainfall Persistence and Termination in the Northeastern Haor Region of Bangladesh
+* Understanding Multi-Hazard Risks in a Changing Climate: A Review of Global Patterns, Drivers, and Impacts (2015–2025)
+
+## Completed projects
+
+Manuscripts prepared for submission.
+
+* An Explainable AI-Enhanced Watershed Digital Twin for Streamflow Prediction under Hydroclimatic Extremes in the Transboundary Sari-Gowain Basin
+* Hydroclimatic whiplash and cropland stress in the Sunamganj Haor, Bangladesh
+* Spatiotemporal Hydro-Environmental Controls on Vegetation Condition in Ratargul Swamp Forest: An Explainable Remote-Sensing and Machine-Learning Assessment
+
+## Theses
+
+* **MS thesis:** [Seasonal Water Paradox and Compound Hydroclimatic Risk Regimes in Bangladesh's Teesta River Basin: A Multi-Source Remote Sensing and Machine Learning Assessment](https://drive.google.com/file/d/1w-O7oJ8jgObUzvtMe8VhtuLcTHvOO_4q/view?usp=sharing)
+* **BSc research project:** [What Shapes Earthquake Risk in Bangladesh? Geospatial Insights from Physical and Social Factors Using a Spatial Meta-Regression Approach](https://drive.google.com/file/d/19F2S4iPMYGQ3waHf5sSjGPxxNi88a2rc/view?usp=sharing)

@@ -7,13 +7,13 @@ My portfolio site, built with Jekyll and published with GitHub Pages.
 | To change | Edit |
 |---|---|
 | Name, photo, bio and profile links | `_config.yml` and `images/profile.jpg` |
-| Home page | `_pages/about.md` |
+| Home page, education and experience | `_pages/home.md` |
 | Journal articles and book chapter | `_publications/`, one file each; `order` sets the position |
 | Conference work | `_talks/` |
 | Projects and manuscripts under review | `_pages/research.md` |
 | Software and data | `_portfolio/` |
 | News | `_posts/` |
-| CV | `_pages/cv.md` (publications and conferences fill in automatically) |
+| About page: skills, leadership, awards, courses, references | `_pages/about.md` |
 | Menu | `_data/navigation.yml` |
 | Footer | `_includes/footer.html` |
 

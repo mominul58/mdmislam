@@ -1,34 +1,47 @@
 ---
-permalink: /
-title: "Geospatial science for water and climate risk"
-description: "Md. Mominul Islam works on GIS, hydrology and explainable AI for flood susceptibility, hydroclimatic extremes and multi-hazard risk."
+layout: single
+title: "About"
+permalink: /about/
 author_profile: true
 redirect_from:
-  - /about/
   - /about.html
+  - /cv/
+  - /resume
 ---
 
-{% include base_path %}
+## Skills
 
-I hold an MS in Geography and Environment from Shahjalal University of Science and Technology (completed November 2026) and work as a GIS Analyst (Water Resources) at SPEKTER GmbH. I combine Earth observation, hydrological and hydraulic modelling, and explainable machine learning to investigate flood susceptibility, hydroclimatic extremes and multi-hazard risk.
+* **GIS and remote sensing:** ArcGIS Pro, ArcMap, QGIS, Google Earth Engine, Earth observation, geospatial and statistical analysis
+* **Hydrological and hydraulic modelling:** SWAT+, hydrological process analysis, watershed digital twin, MIKE Zero, MIKE FLOOD, MIKE 11, MIKE 21, MIKE+, HEC-RAS, Delft3D, HydroAS
+* **Hydroclimatic and EO analysis:** streamflow modelling, water-balance analysis, MODIS ET, SMAP soil moisture, ERA5-Land, CHIRPS
+* **Programming and data analysis:** R, Python, explainable AI (SHAP), time-series analysis, uncertainty analysis, Google Earth Engine (JavaScript)
+* **Graphics and software:** Adobe Illustrator, Adobe Photoshop, Civil 3D, Microsoft Office Suite
+* **Languages:** English (fluent), Bengali (native)
 
-My work includes [10 published peer-reviewed articles]({{ base_path }}/publications/), [19 manuscripts under review]({{ base_path }}/research/#manuscripts-under-review) and [FloodML-Geo]({{ base_path }}/software/#floodml-geo), an open-source QGIS plugin for machine-learning flood susceptibility mapping.
+## Leadership
 
-**I am seeking a PhD focused on compound climate risk, flood modelling and watershed digital twins.** [Get in touch by email](mailto:{{ site.author.email }}).
+* General Secretary, YouthMappers at SUST, Apr 2024 – present
+* President, Tangail Students' Association, SUST, Feb 2024 – Mar 2025
+* Asst. General Secretary, GEE Society, SUST, Jul 2023 – Oct 2024
 
-## Goals
+## Awards
 
-* To develop innovative, data-driven approaches that connect geospatial science, hydrology, AI, and climate research to better understand environmental risks.
-* To translate research into practical solutions for resilient communities, sustainable water systems, and climate-informed decision-making.
+* SUST Higher Education Fellowship/Scholarship, Shahjalal University of Science and Technology, 2026
+* University Merit Scholarship, Shahjalal University of Science and Technology, Fall 2019 – Spring 2020
 
-## Selected work
+## Courses and training
 
-* [What Shapes Earthquake Risk in Bangladesh?](https://doi.org/10.1007/s41748-026-01089-4) Physical and social factors assessed through spatial meta-regression. *Earth Systems and Environment*, 2026.
-* [Urban vegetation, surface heat and cooling priorities in Sylhet](https://doi.org/10.1016/j.scs.2026.108199). *Sustainable Cities and Society* 154, 108199.
-* [MS thesis on compound hydroclimatic risk]({{ base_path }}/research/#theses) in Bangladesh's Teesta River Basin.
+* R Programming for Data Analytics, Cognitive Solution Bangladesh, Mar 2025
+* GIS Analysis with GeoPandas (Python), GeoDelta Labs, online, Feb 2025
+* Programming with Python, EDGE IICT, SUST, Dec 2024
+* ArcGIS Pro for Regional Planning, GEE Society, SUST, Jul 2024
 
-## Latest updates
+## References
 
-{% for post in site.posts limit:3 %}
-* {{ post.date | date: "%-d %B %Y" }}: [{{ post.title }}]({{ base_path }}{{ post.url }})
-{% endfor %}
+* **Dr. Md. Anowarul Islam**, Associate Professor, Dept. of Geography and Environment, SUST. [anowar-gee@sust.edu](mailto:anowar-gee@sust.edu)
+* **Md. Najmul Kabir**, Assistant Professor, Dept. of Geography and Environment, SUST. [n.kabir-gee@sust.edu](mailto:n.kabir-gee@sust.edu)
+* **Md. Salman Syed Sani**, Lecturer, Dept. of Geography and Environment, SUST. [salman-gee@sust.edu](mailto:salman-gee@sust.edu)
+
+## Contact
+
+I am open to collaboration on GIS, hydrological modelling and climate risk research, and to PhD opportunities in flood modelling and machine-learning-based hazard assessment. Email me at [{{ site.author.email }}](mailto:{{ site.author.email }}).
